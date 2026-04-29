@@ -1,0 +1,38 @@
+// Version: 1.0.0
+type ContactSubmission__1061795291 =
+  {
+    email : Text;
+    id : Nat;
+    message : Text;
+    name : Text;
+    submittedAt : Timestamp__497876782
+  };
+type List__415060402<T> = List__790383201<T>;
+type List__790383201<T> =
+  {
+    var blockIndex : Nat__490723111;
+    var blocks : [var [var ?T]];
+    var elementIndex : Nat__490723111
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type Review__572279791 =
+  {
+    clientName : Text;
+    createdAt : Timestamp__497876782;
+    id : Nat;
+    quote : Text;
+    starRating : Nat;
+    titleOrCompany : Text
+  };
+type Timestamp__301639476 = Int;
+type Timestamp__497876782 = Timestamp__301639476;
+actor {
+  stable state :
+    {
+      contacts : List__415060402<ContactSubmission__1061795291>;
+      var nextContactId : Nat;
+      var nextReviewId : Nat;
+      reviews : List__415060402<Review__572279791>
+    }
+};

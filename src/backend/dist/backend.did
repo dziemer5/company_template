@@ -1,0 +1,33 @@
+type Timestamp = int;
+type SubmitResult = 
+ variant {
+   err: text;
+   ok: nat;
+ };
+type ReviewInput = 
+ record {
+   clientName: text;
+   quote: text;
+   starRating: nat;
+   titleOrCompany: text;
+ };
+type Review = 
+ record {
+   clientName: text;
+   createdAt: Timestamp;
+   id: nat;
+   quote: text;
+   starRating: nat;
+   titleOrCompany: text;
+ };
+type ContactInput = 
+ record {
+   email: text;
+   message: text;
+   name: text;
+ };
+service : {
+  addReview: (input: ReviewInput) -> (SubmitResult);
+  listReviews: () -> (vec Review) query;
+  submitContact: (input: ContactInput) -> (SubmitResult);
+}

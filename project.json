@@ -1,0 +1,21 @@
+{
+  "overview": "A modern company website featuring service descriptions, client testimonials, a contact form, and an interactive before/after image comparison slider that lets visitors drag to reveal transformations.",
+  "features": [
+    "Before/after image comparison slider with drag handle",
+    "Services section with animated cards",
+    "Client reviews carousel with star ratings and auto-advance",
+    "Contact form with validation and static contact info",
+    "Fixed navigation with smooth scroll",
+    "Mobile-responsive layout"
+  ],
+  "category": "business",
+  "tags": [
+    "company-website",
+    "before-after-slider",
+    "reviews",
+    "services",
+    "contact-form",
+    "modern-design"
+  ],
+  "last_updated": "2026-04-29T20:48:17.879Z"
+}
